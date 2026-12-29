@@ -11,3 +11,8 @@ settings put secure doze_enabled 1
 To turn it off, you need to change the 1 to 0, so it turns off.
 This is reported working on Infinix XPAD 20 Android 15.
 Any mode of root supported, either its temporary root, or permanent root, its all supported atleast if it uses magisk or KernelSU.
+For IPS Screen, battery consumption would be noticable.
+FEATURES In v1.0
+- Enables AOD
+- Action telling whether the AOD is active or no
+- WebRoot toggle to turn on or off AOD or Always On
