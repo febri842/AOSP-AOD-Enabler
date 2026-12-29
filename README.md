@@ -1,5 +1,5 @@
 AOSP AOD Enabler is a Root Module that lets your mobile phone or tablet that doesnt support AOD becomes AOD Supported!
-This works only for AOSP Based OS, like PixelOS, Infinix XPADs, custom rommed mobile device into AOSP, and others! HyperOS or OneUI wont work.
+This works only for AOSP Based OS, like PixelOS, Infinix XPADs, custom rommed mobile device into AOSP, and others! HyperOS, ColorOS, MIUI, OneUI, and other wont work.
 If you dont have root and you really want it, theres another alternative! But... you cant access the toggling in KernelSU of our modules.
 Code for Unrooted Device (needs Brevent or other ADB Terminal)
 PC (platform-tools): 
